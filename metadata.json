@@ -1,0 +1,6 @@
+{
+  "name": "PinPoint SST",
+  "description": "100% offline CBSE Class 10 Social Science map pointing revision, interactive study map, mistake bank, and exam-style quiz app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

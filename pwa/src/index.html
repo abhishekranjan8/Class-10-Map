@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5">
+  <meta name="description" content="PinPoint SST — 100% offline CBSE Class 10 Social Science map pointing practice, 4K interactive political map, mistake bank, and exam-style quiz app.">
+  <meta name="theme-color" content="#0F2D4A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PinPoint SST">
+  <title>PinPoint SST</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+  <link rel="preload" as="image" href="./assets/india_political_map.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Instant splash shown before JS hydrates (eliminates blank screen) -->
+  <div id="splash" class="splash" role="status" aria-live="polite">
+    <div class="splash-card">
+      <div class="splash-logo-frame">
+        <img src="./icons/icon-192.png" alt="PinPoint SST Logo" width="96" height="96">
+      </div>
+      <h1 class="splash-title">PinPoint SST</h1>
+      <p class="splash-sub">Class 10 Map Practice</p>
+      <div class="splash-progress" aria-hidden="true">
+        <div class="splash-progress-fill"></div>
+      </div>
+      <p class="splash-hint" id="splash-status">Preparing offline maps…</p>
+    </div>
+  </div>
+
+  <!-- Main single-page app shell -->
+  <div id="app" class="app-root" hidden></div>
+
+  <!-- Modal / Sheet portal -->
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <!-- Toast feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Auto-Update Banner (prompt-based Service Worker update) -->
+  <button id="update-banner" class="update-banner" type="button" hidden aria-live="assertive">
+    <span class="update-dot" aria-hidden="true"></span>
+    <span class="update-text">New update available — Tap to Refresh</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/>
+    </svg>
+  </button>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

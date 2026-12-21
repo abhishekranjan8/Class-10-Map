@@ -1,0 +1,12 @@
+{
+  "name": "pinpoint-sst-pwa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PinPoint SST — 100% Offline-First Progressive Web App for CBSE Class 10 Social Science map pointing practice.",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node serve.mjs",
+    "preview": "node serve.mjs"
+  }
+}

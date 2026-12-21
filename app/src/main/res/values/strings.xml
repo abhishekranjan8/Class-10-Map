@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">PinPoint SST</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_reset_zoom">Reset map zoom</string>
+    <string name="cd_toggle_labels">Toggle pin labels</string>
+    <string name="cd_filter_points">Filter map points</string>
+    <string name="cd_india_map">Interactive political map of India</string>
+    <string name="cd_close_sheet">Close details card</string>
+    <string name="cd_hint">Show state hint</string>
+    <string name="cd_delete_mistake">Remove from mistake bank</string>
+    <string name="home_title">Class 10 SST</string>
+    <string name="home_subtitle">Map Master</string>
+    <string name="search_placeholder">Search Dandi, Tarapur, Hirakud…</string>
+    <string name="mastery_label">Overall Syllabus Readiness</string>
+    <string name="card_curriculum_title">Curriculum &amp; Revision</string>
+    <string name="card_curriculum_sub">Browse official CBSE syllabus by chapter</string>
+    <string name="card_practice_title">Practice &amp; Quick Test</string>
+    <string name="card_practice_sub">2-second pin drop quiz with exam timer</string>
+    <string name="card_mistakes_title">Mistake Bank</string>
+    <string name="card_mistakes_sub">Revise weak points you missed</string>
+    <string name="card_explore_title">Explore Study Map</string>
+    <string name="card_explore_sub">All 87 syllabus points with filters</string>
+</resources>
